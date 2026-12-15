@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OVERclock - Eventos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">  
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="main.html">OVER<span>clock</span></a>
+
+      <nav id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="main.html">Inicio</a></li>
+          <li><a href="club.html">El club</a></li>
+          <li><a href="espacios.html">Espacios</a></li>
+          <li><a href="membresias.html">Membresías</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </nav>
+
+      <div class="tools">
+        <button class="btn ghost small" id="themeBtn" type="button" aria-pressed="false">Modo noche</button>
+        <button class="btn ghost small menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h1 class="title">Eventos y torneos</h1>
+        <p class="lead">En OVERclock organizamos torneos, competiciones y actividades para que los usuarios puedan jugar, conocer a otras personas y disfrutar de la comunidad.</p>
+
+        <div class="spaces">
+
+          <!-- Torneos eSports -->
+          <article class="card big">
+            <img src="img/torneo.jpg" alt="Torneo de videojuegos en una arena gaming" style="width:100%; height:240px; object-fit:cover; border-radius:8px; margin-bottom:16px;">
+
+            <span class="tag">Torneos</span>
+            <h3>Competiciones eSports</h3>
+            <p>Participa en torneos de videojuegos, demuestra tus habilidades y compite contra otros jugadores del club.</p>
+
+            <div class="card-buttons">
+              <button class="btn ghost small" type="button" data-info="torneos">Ver información</button>
+            </div>
+          </article>
+
+          <!-- Juegos en equipo -->
+          <article class="card">
+            <img src="img/equipo.jpg" alt="Jugadores participando en una competición por equipos" style="width:100%; height:180px; object-fit:cover; border-radius:8px; margin-bottom:16px;">
+
+            <span class="tag">Competición</span>
+            <h3>Juegos en equipo</h3>
+            <p>Forma un equipo con tus amigos o conoce a otros jugadores para participar en partidas y desafíos.</p>
+
+            <div class="card-buttons">
+              <button class="btn ghost small" type="button" data-info="equipo">Ver información</button>
+            </div>
+          </article>
+
+          <!-- Actividades del club -->
+          <article class="card">
+            <img src="img/eventos.jpg" alt="Actividad organizada en el club" style="width:100%; height:180px; object-fit:cover; border-radius:8px; margin-bottom:16px;">
+
+            <span class="tag">Comunidad</span>
+            <h3>Actividades del club</h3>
+            <p>Encuentros, actividades temáticas y eventos especiales para compartir experiencias con otros usuarios.</p>
+
+            <div class="card-buttons">
+              <button class="btn ghost small" type="button" data-info="actividades">Ver información</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Información de torneos -->
+  <dialog id="info-torneos">
+    <div class="panel">
+      <h2>Competiciones eSports</h2>
+      <p>Organizamos torneos de videojuegos para jugadores de diferentes niveles.</p>
+      <ul>
+        <li>Competiciones individuales y por equipos.</li>
+        <li>Partidas organizadas en la arena gaming.</li>
+        <li>Clasificaciones y premios para los participantes.</li>
+      </ul>
+      <button class="btn small" type="button" data-close>Cerrar</button>
+    </div>
+  </dialog>
+
+  <!-- Información de juegos en equipo -->
+  <dialog id="info-equipo">
+    <div class="panel">
+      <h2>Juegos en equipo</h2>
+      <p>Actividades para jugar en grupo, colaborar y competir con otros usuarios.</p>
+      <ul>
+        <li>Partidas multijugador.</li>
+        <li>Retos entre equipos.</li>
+        <li>Actividades para conocer a otros jugadores.</li>
+      </ul>
+      <button class="btn small" type="button" data-close>Cerrar</button>
+    </div>
+  </dialog>
+
+  <!-- Información de actividades -->
+  <dialog id="info-actividades">
+    <div class="panel">
+      <h2>Actividades del club</h2>
+      <p>También organizamos encuentros y eventos especiales para la comunidad OVERclock.</p>
+      <ul>
+        <li>Eventos temáticos.</li>
+        <li>Encuentros entre usuarios.</li>
+        <li>Actividades especiales durante el año.</li>
+      </ul>
+      <button class="btn small" type="button" data-close>Cerrar</button>
+    </div>
+  </dialog>
+
+  <footer id="contacto">
+    <div class="wrap foot">
+
+      <div>
+        <h3>Contacto</h3>
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Dirección: pendiente de completar
+        </p>
+
+        <p>
+          <i class="fa-solid fa-phone"></i>
+          Teléfono: pendiente
+        </p>
+
+        <p>
+          <i class="fa-solid fa-envelope"></i>
+          Correo: pendiente
+        </p>
+      </div>
+
+      <div>
+        <h3>Horario</h3>
+        <p>Coworking: lunes a viernes, mañanas</p>
+        <p>Gaming: desde las 16:00 y fines de semana</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

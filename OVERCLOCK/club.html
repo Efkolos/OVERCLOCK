@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OVERclock - El club</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="main.html">OVER<span>clock</span></a>
+
+      <nav id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="main.html">Inicio</a></li>
+          <li><a href="club.html">El club</a></li>
+          <li><a href="espacios.html">Espacios</a></li>
+          <li><a href="membresias.html">Membresías</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </nav>
+
+      <div class="tools">
+        <button class="btn ghost small" id="themeBtn" type="button" aria-pressed="false">Modo noche</button>
+        <button class="btn ghost small menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Presentación del club -->
+    <section>
+      <div class="wrap">
+        <div class="hero">
+          <div>
+            <span class="tag">CONOCE OVERclock</span>
+            <h1>Más que un espacio, un club tecnológico.</h1>
+            <p>
+              OVERclock es un club tecnológico híbrido que reúne en un mismo lugar
+              espacios para trabajar, estudiar, jugar a videojuegos y crear contenido.
+              Nuestro objetivo es ofrecer un entorno cómodo y equipado que se adapte
+              a diferentes necesidades a lo largo del día.
+            </p>
+          </div>
+
+          <div class="panel">
+            <h2>Un espacio para todos</h2>
+            <p style="color:var(--text2);font-size:14px">
+              Combinamos tecnología, comodidad y entretenimiento en un mismo club.
+            </p>
+            <ul class="schedule">
+              <li><span>Estudiantes</span><b>Estudio</b></li>
+              <li><span>Freelancers</span><b>Trabajo</b></li>
+              <li><span>Gamers</span><b>Gaming</b></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Concepto del club -->
+    <section>
+      <div class="wrap">
+        <h2 class="title">Un club, dos ritmos</h2>
+        <p class="lead">
+          OVERclock aprovecha diferentes momentos del día para ofrecer dos ambientes.
+          Durante las mañanas es un espacio tranquilo de coworking y estudio.
+          A partir de las 16:00, el ambiente cambia para dar paso a las actividades
+          gaming y los eSports.
+        </p>
+
+        <div class="spaces">
+          <article class="card big">
+            <span class="tag">Durante el día</span>
+            <h3>Coworking y estudio</h3>
+            <p>
+              Un entorno pensado para concentrarse, trabajar y estudiar,
+              con conexión estable, equipamiento moderno y un ambiente cómodo.
+            </p>
+            <ul>
+              <li>Fibra simétrica</li>
+              <li>Monitores 4K</li>
+              <li>Café de especialidad</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="tag">Desde las 16:00</span>
+            <h3>Gaming y eSports</h3>
+            <p>
+              Un espacio dedicado a los videojuegos, la competición
+              y las actividades de la comunidad.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="tag">Fines de semana</span>
+            <h3>Comunidad gaming</h3>
+            <p>
+              Torneos locales y actividades para compartir la experiencia
+              con otros jugadores.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Características del club -->
+    <section style="padding-top:0">
+      <div class="wrap">
+        <h2 class="title">Nuestra propuesta</h2>
+        <p class="lead">
+          La idea de OVERclock es combinar diferentes servicios y aprovechar
+          la tecnología para crear un espacio flexible y accesible.
+        </p>
+
+        <div class="plans">
+          <article class="card">
+            <h3>Tecnología</h3>
+            <p>
+              Equipamiento moderno para trabajar, estudiar y disfrutar
+              de los videojuegos.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Comodidad</h3>
+            <p>
+              Espacios adaptados a diferentes actividades y necesidades
+              de los usuarios.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Comunidad</h3>
+            <p>
+              Actividades y torneos para conectar a personas
+              con intereses similares.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contacto">
+    <div class="wrap foot">
+
+      <div>
+        <h3>Contacto</h3>
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Dirección: pendiente de completar
+        </p>
+
+        <p>
+          <i class="fa-solid fa-phone"></i>
+          Teléfono: pendiente
+        </p>
+
+        <p>
+          <i class="fa-solid fa-envelope"></i>
+          Correo: pendiente
+        </p>
+      </div>
+
+      <div>
+        <h3>Horario</h3>
+        <p>Coworking: lunes a viernes, mañanas</p>
+        <p>Gaming: desde las 16:00 y fines de semana</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

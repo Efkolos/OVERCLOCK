@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OVERclock - Espacios</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="main.html">OVER<span>clock</span></a>
+
+      <nav id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="main.html">Inicio</a></li>
+          <li><a href="club.html">El club</a></li>
+          <li><a href="espacios.html">Espacios</a></li>
+          <li><a href="membresias.html">Membresías</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </nav>
+
+      <div class="tools">
+        <button class="btn ghost small" id="themeBtn" type="button" aria-pressed="false">Modo noche</button>
+        <button class="btn ghost small menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h1 class="title">Nuestros espacios</h1>
+        <p class="lead">
+          OVERclock cuenta con tres zonas diferentes, pensadas para trabajar,
+          jugar y descansar. Cada espacio tiene su propio ambiente y equipamiento.
+        </p>
+
+        <div class="spaces">
+
+          <!-- Zona de coworking -->
+          <article class="card big">
+            <img src="img/coworking.jpg" alt="Zona de coworking con ordenadores y puestos de trabajo" style="width:100%; height:440px; object-fit:cover; border-radius:8px; margin-bottom:16px;">
+
+            <span class="tag">Coworking</span>
+            <h3>Zona de trabajo y estudio</h3>
+            <p>Un espacio tranquilo y cómodo para estudiar, trabajar o concentrarte en tus proyectos.</p>
+
+            <div class="card-buttons">
+              <button class="btn ghost small" type="button" data-info="coworking">Ver información</button>
+              <button class="btn small" type="button" data-reserve="Coworking">Hacer reserva</button>
+            </div>
+          </article>
+
+          <!-- Zona gaming -->
+          <article class="card">
+            <img src="img/gaming.jpg" alt="Zona gaming con ordenadores de alto rendimiento" style="width:100%; height:180px; object-fit:cover; border-radius:8px; margin-bottom:16px;">
+
+            <span class="tag">Gaming arena</span>
+            <h3>Arena eSports</h3>
+            <p>Equipos de alto rendimiento para jugar, competir y participar en torneos.</p>
+
+            <div class="card-buttons">
+              <button class="btn ghost small" type="button" data-info="gaming">Ver información</button>
+              <button class="btn small" type="button" data-reserve="Gaming">Hacer reserva</button>
+            </div>
+          </article>
+
+          <!-- Zona de descanso -->
+          <article class="card">
+            <img src="img/descanso.jpg" alt="Zona de descanso del club" style="width:100%; height:180px; object-fit:cover; border-radius:8px; margin-bottom:16px;">
+
+            <span class="tag">Descanso</span>
+            <h3>Zona de descanso</h3>
+            <p>Un lugar para desconectar, relajarte y pasar un rato entre actividades.</p>
+
+            <div class="card-buttons">
+              <button class="btn ghost small" type="button" data-info="descanso">Ver información</button>
+            </div>
+
+            <p style="margin-top:12px;">Acceso libre, sin necesidad de reserva.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Información de coworking -->
+  <dialog id="info-coworking">
+    <div class="panel">
+      <h2>Zona de trabajo y estudio</h2>
+      <p>Un espacio pensado para trabajar y estudiar en un ambiente tranquilo.</p>
+      <ul>
+        <li>Fibra simétrica de alta velocidad.</li>
+        <li>Monitores 4K.</li>
+        <li>Sillas ergonómicas.</li>
+        <li>Café de especialidad.</li>
+      </ul>
+      <button class="btn small" type="button" data-close>Cerrar</button>
+    </div>
+  </dialog>
+
+  <!-- Información de gaming -->
+  <dialog id="info-gaming">
+    <div class="panel">
+      <h2>Arena eSports</h2>
+      <p>Una zona equipada para disfrutar de videojuegos y competiciones.</p>
+      <ul>
+        <li>PCs de gama alta.</li>
+        <li>Periféricos gaming.</li>
+        <li>Cabinas de streaming insonorizadas.</li>
+        <li>Torneos y actividades semanales.</li>
+      </ul>
+      <button class="btn small" type="button" data-close>Cerrar</button>
+    </div>
+  </dialog>
+
+  <!-- Información de descanso -->
+  <dialog id="info-descanso">
+    <div class="panel">
+      <h2>Zona de descanso</h2>
+      <p>Un espacio para relajarse y desconectar entre sesiones de trabajo o gaming.</p>
+      <ul>
+        <li>Acceso libre para los usuarios del club.</li>
+        <li>Espacio para descansar y socializar.</li>
+        <li>No necesita reserva.</li>
+      </ul>
+      <button class="btn small" type="button" data-close>Cerrar</button>
+    </div>
+  </dialog>
+
+  <!-- Formulario de reserva -->
+  <dialog id="reserva-dialog">
+    <div class="panel">
+      <h2>Reservar un espacio</h2>
+      <p>Completa los siguientes datos para realizar tu reserva.</p>
+
+      <form id="form-reserva">
+
+        <div id="paso1">
+          <label for="zona">Zona</label>
+          <select id="zona" name="zona" required>
+            <option value="">Selecciona una zona</option>
+            <option value="Coworking">Coworking</option>
+            <option value="Gaming">Gaming</option>
+          </select>
+
+          <label for="fecha">Fecha</label>
+          <input type="date" id="fecha" name="fecha" required>
+
+          <label for="hora">Hora</label>
+          <input type="time" id="hora" name="hora" required>
+
+          <label for="sitio">Sitio disponible</label>
+          <select id="sitio" name="sitio" required>
+            <option value="">Primero selecciona una zona</option>
+          </select>
+
+          <button type="button" class="btn" id="siguiente">Siguiente</button>
+        </div>
+
+        <div id="paso2" hidden>
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+
+          <button type="button" class="btn ghost" id="anterior">Anterior</button>
+          <button type="submit" class="btn">Confirmar reserva</button>
+        </div>
+
+        <button type="button" class="btn ghost" data-close>Cerrar</button>
+
+      </form>
+    </div>
+  </dialog>
+
+  <footer id="contacto">
+    <div class="wrap foot">
+
+      <div>
+        <h3>Contacto</h3>
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Dirección: pendiente de completar
+        </p>
+
+        <p>
+          <i class="fa-solid fa-phone"></i>
+          Teléfono: pendiente
+        </p>
+
+        <p>
+          <i class="fa-solid fa-envelope"></i>
+          Correo: pendiente
+        </p>
+      </div>
+
+      <div>
+        <h3>Horario</h3>
+        <p>Coworking: lunes a viernes, mañanas</p>
+        <p>Gaming: desde las 16:00 y fines de semana</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
