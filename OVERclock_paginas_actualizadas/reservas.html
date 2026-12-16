@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OVERclock - Reservas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="main.html">OVER<span>clock</span></a>
+
+      <nav id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="main.html">Inicio</a></li>
+          <li><a href="club.html">El club</a></li>
+          <li><a href="espacios.html">Espacios</a></li>
+          <li><a href="membresias.html">Membresías</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </nav>
+
+      <div class="tools">
+        <button class="btn ghost small" id="themeBtn" type="button" aria-pressed="false">Modo noche</button>
+        <button class="btn ghost small menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="wrap">
+        <h1 class="title">Reserva tu espacio</h1>
+        <p class="lead">
+          Elige la zona que necesitas y reserva tu sitio en OVERclock.
+          Puedes venir a trabajar, estudiar o disfrutar del gaming.
+        </p>
+
+        <div class="spaces">
+
+          <!-- Coworking -->
+          <article class="card big">
+            <span class="tag">Coworking</span>
+            <h3>Zona de trabajo y estudio</h3>
+            <p>
+              Un espacio tranquilo y cómodo para concentrarte,
+              estudiar o trabajar con todo lo que necesitas.
+            </p>
+            <ul>
+              <li>Fibra óptica simétrica</li>
+              <li>Monitores 4K</li>
+              <li>Sillas ergonómicas</li>
+              <li>Ambiente tranquilo</li>
+            </ul>
+
+            <div class="card-buttons">
+              <button class="btn" type="button" data-reserve-fixed="Coworking">Reservar coworking</button>
+            </div>
+          </article>
+
+          <!-- Gaming -->
+          <article class="card">
+            <span class="tag">Gaming arena</span>
+            <h3>Arena eSports</h3>
+            <p>
+              Disfruta de ordenadores de alto rendimiento,
+              periféricos gaming y partidas con amigos.
+            </p>
+            <ul>
+              <li>PCs de gama alta</li>
+              <li>Periféricos gaming</li>
+              <li>Ambiente competitivo</li>
+            </ul>
+
+            <div class="card-buttons">
+              <button class="btn ghost" type="button" data-reserve-fixed="Gaming">Reservar gaming</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Formulario de reserva -->
+  <dialog id="reserva-dialog">
+    <div class="panel">
+      <h2>Reservar un espacio</h2>
+      <p>Completa los siguientes datos para realizar tu reserva.</p>
+
+      <form id="form-reserva">
+
+        <div id="paso1">
+          <label for="zona">Zona</label>
+          <select id="zona" name="zona" required>
+            <option value="">Selecciona una zona</option>
+            <option value="Coworking">Coworking</option>
+            <option value="Gaming">Gaming</option>
+          </select>
+
+          <label for="fecha">Fecha</label>
+          <input type="date" id="fecha" name="fecha" required>
+
+          <label for="hora">Hora</label>
+          <input type="time" id="hora" name="hora" required>
+
+          <label for="sitio">Sitio disponible</label>
+          <select id="sitio" name="sitio" required>
+            <option value="">Primero selecciona una zona</option>
+          </select>
+
+          <button type="button" class="btn" id="siguiente">Siguiente</button>
+        </div>
+
+        <div id="paso2" hidden>
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+
+          <button type="button" class="btn ghost" id="anterior">Anterior</button>
+          <button type="submit" class="btn">Confirmar reserva</button>
+        </div>
+
+        <button type="button" class="btn ghost" data-close>Cerrar</button>
+
+      </form>
+    </div>
+  </dialog>
+
+  <footer id="contacto">
+    <div class="wrap foot">
+
+      <div>
+        <h3>Contacto</h3>
+        <p>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+          Dirección: pendiente de completar
+        </p>
+
+        <p>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 2a16 16 0 0 0 5.5 5.5l2-2.5 5 2v4c0 1.1-.9 2-2 2C10.7 21 3 13.3 3 5c0-1.1.9-2 2-2Z"></path></svg>
+          Teléfono: pendiente
+        </p>
+
+        <p>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+          Correo: pendiente
+        </p>
+      </div>
+
+      <div>
+        <h3>Horario</h3>
+        <p>Coworking: lunes a viernes, mañanas</p>
+        <p>Gaming: desde las 16:00 y fines de semana</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

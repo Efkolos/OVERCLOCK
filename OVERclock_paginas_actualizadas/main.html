@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OVERclock - Coworking de día, arena gaming de noche</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Cabecera -->
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="main.html">OVER<span>clock</span></a>
+
+      <nav id="nav" aria-label="Principal">
+        <ul>
+          <li><a href="main.html">Inicio</a></li>
+          <li><a href="club.html">El club</a></li>
+          <li><a href="espacios.html">Espacios</a></li>
+          <li><a href="membresias.html">Membresías</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="reservas.html">Reservas</a></li>
+        </ul>
+      </nav>
+
+      <div class="tools">
+        <button class="btn ghost small" id="themeBtn" type="button" aria-pressed="false">
+          Modo noche
+        </button>
+
+        <button class="btn ghost small menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">
+          Menú
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Presentación principal -->
+    <div class="wrap">
+      <section class="hero" id="inicio">
+
+        <div>
+          <h1>Trabaja por la mañana. Juega por la tarde.</h1>
+
+          <p>
+            OVERclock es un club tecnológico con fibra simétrica,
+            monitores 4K y PCs de gama alta. Por el día es un espacio
+            de coworking y estudio; desde las 16:00 se convierte
+            en una arena de eSports.
+          </p>
+
+          <div class="actions">
+            <a class="btn" href="reservas.html">Reservar un sitio</a>
+            <a class="btn ghost" href="membresias.html">Ver membresías</a>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2 id="modeTitle">Ahora: modo día</h2>
+
+          <p>
+            La web cambia con el horario del club.
+            También puedes cambiarla tú con el botón de arriba.
+          </p>
+
+          <ul class="schedule">
+            <li id="rowDay">
+              <span>Lunes a viernes, hasta las 16:00</span>
+              <b>Coworking</b>
+            </li>
+
+            <li id="rowNight">
+              <span>Desde las 16:00 y fines de semana</span>
+              <b>Gaming</b>
+            </li>
+          </ul>
+        </div>
+
+      </section>
+    </div>
+
+    <!-- Información del club -->
+    <section id="club">
+      <div class="wrap">
+        <h2 class="title">Un club, dos ritmos</h2>
+
+        <p class="lead">
+          Muchos estudiantes, freelancers y gamers no tienen en casa
+          el equipo ni el espacio adecuados. OVERclock reúne todo en
+          un solo lugar y se adapta a lo que necesites a lo largo del día.
+        </p>
+
+        <a class="btn ghost" href="club.html">Conoce el club</a>
+      </div>
+    </section>
+
+    <!-- Espacios -->
+    <section id="espacios">
+      <div class="wrap">
+        <h2 class="title">Espacios</h2>
+
+        <p class="lead">
+          Tres zonas con su propio ambiente y equipamiento.
+        </p>
+
+        <div class="spaces">
+
+          <article class="card big">
+            <span class="tag">Coworking</span>
+            <h3>Zona de trabajo y estudio</h3>
+
+            <p>
+              Silencio, ergonomía y café de especialidad
+              para concentrarte y trabajar cómodamente.
+            </p>
+
+            <ul>
+              <li>Fibra simétrica</li>
+              <li>Monitores 4K</li>
+              <li>Sillas ergonómicas</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="tag">Gaming arena</span>
+            <h3>Arena eSports</h3>
+
+            <p>
+              PCs de gama alta, periféricos gaming,
+              cabinas de streaming y torneos semanales.
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="tag">Descanso</span>
+            <h3>Zona de descanso</h3>
+
+            <p>
+              Un espacio para desconectar y relajarse
+              entre sesiones de trabajo o gaming.
+              Acceso libre, sin reserva.
+            </p>
+          </article>
+
+        </div>
+
+        <div class="card-buttons">
+          <a class="btn" href="espacios.html">Ver todos los espacios</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membresías -->
+    <section id="membresias">
+      <div class="wrap">
+        <h2 class="title">Membresías</h2>
+
+        <p class="lead">
+          Elige la opción que mejor se adapte a tus necesidades.
+        </p>
+
+        <div class="plans">
+
+          <article class="card plan">
+            <h3>Coworking</h3>
+            <div class="price">49€<small> / mes</small></div>
+
+            <p>
+              Acceso a la zona de trabajo de lunes a viernes
+              por la mañana.
+            </p>
+
+            <a class="btn ghost" href="membresias.html">Elegir plan</a>
+          </article>
+
+          <article class="card plan featured">
+            <h3>Híbrido</h3>
+            <div class="price">79€<small> / mes</small></div>
+
+            <p>
+              Coworking por la mañana y gaming
+              desde las 16:00.
+            </p>
+
+            <a class="btn" href="membresias.html">Elegir plan</a>
+          </article>
+
+          <article class="card plan">
+            <h3>Gamer</h3>
+            <div class="price">59€<small> / mes</small></div>
+
+            <p>
+              Arena gaming por la tarde
+              y durante los fines de semana.
+            </p>
+
+            <a class="btn ghost" href="membresias.html">Elegir plan</a>
+          </article>
+
+        </div>
+
+        <div class="card-buttons">
+          <a class="btn ghost" href="membresias.html">Ver todas las membresías</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Eventos -->
+    <section id="eventos">
+      <div class="wrap">
+        <h2 class="title">Eventos</h2>
+
+        <p class="lead">
+          Organizamos torneos y actividades para nuestra comunidad.
+          Un lugar para competir, jugar en equipo y conocer a otros usuarios.
+        </p>
+
+        <a class="btn" href="eventos.html">Descubrir eventos</a>
+      </div>
+    </section>
+
+    <!-- Reservas -->
+    <section id="reservas">
+      <div class="wrap">
+        <h2 class="title">¿Quieres reservar tu sitio?</h2>
+
+        <p class="lead">
+          Elige entre la zona de coworking y la arena gaming.
+          Selecciona el día, la hora y el puesto que prefieras.
+        </p>
+
+        <a class="btn" href="reservas.html">Hacer una reserva</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer id="contacto">
+    <div class="wrap foot">
+
+      <div>
+        <h3>Contacto</h3>
+        <p>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+          Dirección: pendiente de completar
+        </p>
+
+        <p>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 2a16 16 0 0 0 5.5 5.5l2-2.5 5 2v4c0 1.1-.9 2-2 2C10.7 21 3 13.3 3 5c0-1.1.9-2 2-2Z"></path></svg>
+          Teléfono: pendiente
+        </p>
+
+        <p>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+          Correo: pendiente
+        </p>
+      </div>
+
+      <div>
+        <h3>Horario</h3>
+        <p>Coworking: lunes a viernes, mañanas</p>
+        <p>Gaming: desde las 16:00 y fines de semana</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
