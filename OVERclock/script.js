@@ -1,4 +1,3 @@
-
 // Elementos de la página
 const root = document.documentElement;
 const themeBtn = document.getElementById("themeBtn");
