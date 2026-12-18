@@ -23,11 +23,22 @@ function cambiarTema() {
         root.dataset.theme = "day";
         themeBtn.textContent = "Cambiar a modo noche";
     }
+    localStorage.setItem("tema", root.dataset.theme);
 }
 
-if (themeBtn) {
-    themeBtn.addEventListener("click", cambiarTema);
+// Recuperar el tema guardado
+const temaGuardado = localStorage.getItem("tema");
+
+if (temaGuardado) {
+    root.dataset.theme = temaGuardado;
 }
+if (themeBtn) {
+  themeBtn.textContent = root.dataset.theme === "night"
+    ? "Cambiar a modo día"
+    : "Cambiar a modo noche";
+
+    themeBtn.addEventListener("click", cambiarTema);
+  }
 
 // Seleccionar lugares según la zona
 function actualizarSitios() {
