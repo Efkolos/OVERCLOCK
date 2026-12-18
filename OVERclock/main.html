@@ -104,7 +104,12 @@
 
             </div>
 
-            <button type="button" class="boton" id="mostrarInfo">
+            <button
+                type="button"
+                class="boton"
+                id="mostrarInfo"
+                aria-expanded="false"
+                aria-controls="formInfo">
                 Reservar membresía
             </button>
 
@@ -113,7 +118,7 @@
                 <h3>Solicitar información</h3>
 
                 <label for="tipoMembresia">Tipo de membresía</label>
-                <select id="tipoMembresia" required>
+                <select id="tipoMembresia" name="tipoMembresia" required>
                     <option value="">Selecciona una membresía</option>
                     <option value="Basic">Basic</option>
                     <option value="Premium">Premium</option>
@@ -121,10 +126,10 @@
                 </select>
 
             <label for="nombreInfo">Nombre</label>
-            <input type="text" id="nombreInfo" required>
+            <input type="text" id="nombreInfo" name="nombre" required>
 
             <label for="emailInfo">Correo electrónico</label>
-            <input type="email" id="emailInfo" required>
+            <input type="email" id="emailInfo" name="email" required>
 
             <button type="submit">Enviar solicitud</button>
 
