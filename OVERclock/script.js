@@ -148,3 +148,48 @@ if (form) {
         cambiarPaso(true);
     });
 }
+
+// Mostrar formulario de membresía
+
+const mostrarInfo = document.getElementById("mostrarInfo");
+const formInfo = document.getElementById("formInfo");
+
+if (mostrarInfo && formInfo) {
+
+    mostrarInfo.addEventListener("click", function() {
+
+        formInfo.hidden = !formInfo.hidden;
+
+        if (formInfo.hidden) {
+            mostrarInfo.textContent = "Reservar membresía";
+            mostrarInfo.setAttribute("aria-expanded", "false");
+        } else {
+            mostrarInfo.textContent = "Cerrar formulario";
+            mostrarInfo.setAttribute("aria-expanded", "true");
+
+            formInfo.scrollIntoView({ behavior: "smooth" });
+        }
+
+    });
+
+}
+
+// Enviar solicitud
+
+if (formInfo) {
+
+    formInfo.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        alert("Solicitud preparada correctamente.");
+
+        formInfo.reset();
+        formInfo.hidden = true;
+
+        mostrarInfo.textContent = "Reservar membresía";
+        mostrarInfo.setAttribute("aria-expanded", "false");
+
+    });
+
+}
