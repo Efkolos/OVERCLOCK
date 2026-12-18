@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="es" data-theme="day">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OVERclock | Reservas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Cabecera -->
+    <header>
+        <h1>OVERclock</h1>
+
+        <nav>
+            <a href="main.html">Inicio</a>
+            <a href="#reservas">Reservar</a>
+        </nav>
+
+        <button id="themeBtn" type="button">Cambiar tema</button>
+    </header>
+
+    <main id="contenido">
+        <section id="reservas">
+            <h2>Reserva tu espacio</h2>
+            <p>Elige la zona, la fecha y el horario que prefieras.</p>
+
+            <form id="form-reserva">
+
+                <!-- Paso 1 -->
+                <div id="paso1">
+
+                    <label for="zona">Tipo de espacio</label>
+                    <select id="zona" name="zona" required>
+                        <option value="">Selecciona una zona</option>
+                        <option value="Coworking">Coworking</option>
+                        <option value="Gaming">Gaming</option>
+                    </select>
+
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" name="fecha" required>
+
+                    <label for="hora">Hora</label>
+                    <input type="time" id="hora" name="hora" required>
+
+                    <label for="sitio">Lugar</label>
+                    <select id="sitio" name="sitio" required>
+                        <option value="">Selecciona primero una zona</option>
+                    </select>
+
+                    <button type="button" id="siguiente">Siguiente</button>
+                </div>
+
+                <!-- Paso 2 -->
+                <div id="paso2" hidden>
+
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <button type="button" id="anterior">Volver</button>
+                    <button type="submit">Confirmar reserva</button>
+
+                </div>
+
+            </form>
+
+            <p>
+                <a href="main.html">Volver a la página principal</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>OVERclock - Coworking & Gaming</p>
+    </footer>
+
+</body>
+</html>
