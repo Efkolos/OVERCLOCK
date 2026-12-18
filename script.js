@@ -18,10 +18,10 @@ const anterior = document.getElementById("anterior");
 function cambiarTema() {
     if (root.dataset.theme === "day") {
         root.dataset.theme = "night";
-        themeBtn.textContent = "Cambiar a modo día";
+        themeBtn.textContent = "Modo día";
     } else {
         root.dataset.theme = "day";
-        themeBtn.textContent = "Cambiar a modo noche";
+        themeBtn.textContent = "Modo noche";
     }
     localStorage.setItem("tema", root.dataset.theme);
 }
@@ -34,8 +34,8 @@ if (temaGuardado) {
 }
 if (themeBtn) {
   themeBtn.textContent = root.dataset.theme === "night"
-    ? "Cambiar a modo día"
-    : "Cambiar a modo noche";
+    ? "Modo día"
+    : "Modo noche";
 
     themeBtn.addEventListener("click", cambiarTema);
   }

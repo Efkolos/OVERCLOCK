@@ -123,6 +123,29 @@ button:hover, .boton:hover {
     transform: translateY(-2px);
 }
 
+.botones-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#userBtn {
+    padding: 8px;
+    background: transparent;
+    border: none;
+    color: var(--text);
+}
+
+#userBtn svg {
+    width: 28px;
+    height: 28px;
+}
+
+#userBtn:hover {
+    color: var(--primary);
+    transform: none;
+}
+
 :focus-visible {
     outline: 3px solid var(--primary);
     outline-offset: 3px;
