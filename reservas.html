@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es" data-theme="day">
 <head>
@@ -16,70 +17,78 @@
         <h1>OVERclock</h1>
 
         <nav>
-            <a href="index.html">Inicio</a>
-            <a href="#reservas">Reservar</a>
+            <a href="index.html" data-i18n="navHome">Inicio</a>
+            <a href="#reservas" data-i18n="navBooking">Reservar</a>
         </nav>
 
-        <button id="themeBtn" type="button">Cambiar tema</button>
+        <div class="botones-header">
+            <select id="languageSelect" aria-label="Select language">
+                <option value="es">ES</option>
+                <option value="en">EN</option>
+                <option value="ru">RU</option>
+            </select>
+
+            <button id="themeBtn" type="button">Cambiar tema</button>
+        </div>
     </header>
 
     <main id="contenido">
         <section id="reservas">
-            <h2>Reserva tu espacio</h2>
-            <p>Elige la zona, la fecha y el horario que prefieras.</p>
+            <h2 data-i18n="bookingTitle">Reserva tu espacio</h2>
+            <p data-i18n="bookingDescription">Elige la zona, la fecha y el horario que prefieras.</p>
 
             <form id="form-reserva">
 
                 <!-- Paso 1 -->
                 <div id="paso1">
 
-                    <label for="zona">Tipo de espacio</label>
+                    <label for="zona" data-i18n="zoneLabel">Tipo de espacio</label>
                     <select id="zona" name="zona" required>
-                        <option value="">Selecciona una zona</option>
+                        <option value="" data-i18n="selectZone">Selecciona una zona</option>
                         <option value="Coworking">Coworking</option>
                         <option value="Gaming">Gaming</option>
                     </select>
 
-                    <label for="fecha">Fecha</label>
+                    <label for="fecha" data-i18n="dateLabel">Fecha</label>
                     <input type="date" id="fecha" name="fecha" required>
 
-                    <label for="hora">Hora</label>
+                    <label for="hora" data-i18n="timeLabel">Hora</label>
                     <input type="time" id="hora" name="hora" required>
 
-                    <label for="sitio">Lugar</label>
+                    <label for="sitio" data-i18n="placeLabel">Lugar</label>
                     <select id="sitio" name="sitio" required>
-                        <option value="">Selecciona primero una zona</option>
+                        <option value="" data-i18n="selectZoneFirst">Selecciona primero una zona</option>
                     </select>
 
-                    <button type="button" id="siguiente">Siguiente</button>
+                    <button type="button" id="siguiente" data-i18n="next">Siguiente</button>
                 </div>
 
                 <!-- Paso 2 -->
                 <div id="paso2" hidden>
 
-                    <label for="nombre">Nombre</label>
+                    <label for="nombre" data-i18n="nameLabel">Nombre</label>
                     <input type="text" id="nombre" name="nombre" required>
 
-                    <label for="email">Correo electrónico</label>
+                    <label for="email" data-i18n="emailLabel">Correo electrónico</label>
                     <input type="email" id="email" name="email" required>
 
-                    <button type="button" id="anterior">Volver</button>
-                    <button type="submit">Confirmar reserva</button>
+                    <button type="button" id="anterior" data-i18n="back">Volver</button>
+                    <button type="submit" data-i18n="confirmBooking">Confirmar reserva</button>
 
                 </div>
 
             </form>
 
             <p>
-                <a href="index.html" class="volver">Volver a la página principal</a>
+                <a href="index.html" class="boton volver" data-i18n="returnHome">Volver a la página principal</a>
             </p>
         </section>
     </main>
 
     <footer>
-        <h4>OVERclock - Coworking & Gaming</h4>
-        <h4>Un espacio para trabajar, jugar y compartir.</h4>
-        <p>E-mail: overclock@gmail.com | Teléfono: 670 000 000   |  Ubicación: Torrent, Valencia</p>
+        <h4 data-i18n="footerTitle">OVERclock - Coworking & Gaming</h4>
+        <h4 data-i18n="footerDescription">Un espacio para trabajar, jugar y compartir.</h4>
+        <p data-i18n="footerContact">E-mail: overclock@gmail.com | Teléfono: 670 000 000 | Ubicación: Torrent, Valencia</p>
     </footer>
 
 </body>
