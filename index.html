@@ -1,35 +1,57 @@
 <!DOCTYPE html>
 <html lang="es" data-theme="day">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>OVERclock | Club</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
     <!-- Cabecera -->
+
     <header>
         <h1>OVERclock</h1>
 
         <nav>
-            <a href="#club">Club</a>
-            <a href="#espacios">Espacios</a>
-            <a href="#membresias">Membresías</a>
-            <a href="#eventos">Eventos</a>
-            <a href="reservas.html">Reservar</a>
+            <a href="#club" data-i18n="navClub">Club</a>
+            <a href="#espacios" data-i18n="navSpaces">Espacios</a>
+            <a href="#membresias" data-i18n="navMemberships">Membresías</a>
+            <a href="#eventos" data-i18n="navEvents">Eventos</a>
+            <a href="reserva.html" data-i18n="navBooking">Reservar</a>
         </nav>
 
         <div class="botones-header">
-        <button id="themeBtn" type="button">Cambiar tema</button>
-        <button type="button" id="userBtn" aria-label="Mi perfil">
-          <i data-lucide="circle-user-round"></i>
-        </button>
+            <select id="languageSelect" aria-label="Select language">
+                <option value="es">ES</option>
+                <option value="en">EN</option>
+                <option value="ru">RU</option>
+            </select>
+
+            <div class="perfil">
+                <button type="button" id="userBtn" aria-label="Mi perfil" aria-expanded="false"
+                    aria-controls="userPanel">
+                    <i data-lucide="circle-user-round"></i>
+                </button>
+
+                <div id="userPanel" hidden>
+                    <h3 data-i18n="profileTitle">Mi cuenta</h3>
+                    <p data-i18n="profileUser">Usuario OVERclock</p>
+                    <p data-i18n="profileStatus">Miembro del club</p>
+                </div>
+            </div>
+
+            <button id="themeBtn" type="button">Cambiar tema</button>
         </div>
     </header>
+
 
     <main id="contenido">
 
@@ -65,24 +87,24 @@
                 <article class="card">
                     <img src="img/coworking.jpg" alt="Zona de coworking">
                     <h3>Coworking</h3>
-                    <p>Un espacio tranquilo y cómodo para estudiar, 
-                      trabajar y avanzar en proyectos personales.</p>
+                    <p>Un espacio tranquilo y cómodo para estudiar,
+                        trabajar y avanzar en proyectos personales.</p>
                 </article>
 
                 <article class="card">
                     <img src="img/gaming.jpg" alt="Zona gaming">
                     <h3>Gaming Arena</h3>
                     <p>Una zona dedicada al gaming y los esports,
-                      equipada con ordenadores para jugar, competir 
-                      y disfrutar de partidas con otros miembros.</p>
+                        equipada con ordenadores para jugar, competir
+                        y disfrutar de partidas con otros miembros.</p>
                 </article>
 
                 <article class="card">
                     <img src="img/descanso.jpg" alt="Zona de descanso">
                     <h3>Zona de descanso</h3>
-                    <p>Un lugar para hacer una pausa, 
-                      tomar algo y hablar con otros miembros. Puedes venir aquí para descansar
-                      después de estudiar, trabajar o jugar.</p>
+                    <p>Un lugar para hacer una pausa,
+                        tomar algo y hablar con otros miembros. Puedes venir aquí para descansar
+                        después de estudiar, trabajar o jugar.</p>
                     <p class="nota">No se necesita reserva.</p>
                 </article>
 
@@ -115,12 +137,7 @@
 
             </div>
 
-            <button
-                type="button"
-                class="boton"
-                id="mostrarInfo"
-                aria-expanded="false"
-                aria-controls="formInfo">
+            <button type="button" class="boton" id="mostrarInfo" aria-expanded="false" aria-controls="formInfo">
                 Reservar membresía
             </button>
 
@@ -136,13 +153,13 @@
                     <option value="Gaming">Gaming</option>
                 </select>
 
-            <label for="nombreInfo">Nombre</label>
-            <input type="text" id="nombreInfo" name="nombre" required>
+                <label for="nombreInfo">Nombre</label>
+                <input type="text" id="nombreInfo" name="nombre" required>
 
-            <label for="emailInfo">Correo electrónico</label>
-            <input type="email" id="emailInfo" name="email" required>
+                <label for="emailInfo">Correo electrónico</label>
+                <input type="email" id="emailInfo" name="email" required>
 
-            <button type="submit">Enviar solicitud</button>
+                <button type="submit">Enviar solicitud</button>
 
             </form>
         </section>
@@ -156,19 +173,19 @@
                 <article class="card">
                     <img src="img/torneo.jpg" alt="Torneo de videojuegos">
                     <h3>Torneos gaming</h3>
-                    <p>Organizamos competiciones contra 
-                      equipos de otros clubes en diferentes videojuegos.
-                      Puedes participar con tu propio equipo y poner a prueba 
-                      tus habilidades.</p>
+                    <p>Organizamos competiciones contra
+                        equipos de otros clubes en diferentes videojuegos.
+                        Puedes participar con tu propio equipo y poner a prueba
+                        tus habilidades.</p>
                 </article>
 
                 <article class="card">
                     <img src="img/equipo.jpg" alt="Personas trabajando en equipo">
                     <h3>Comunidad</h3>
                     <p>Organizamos actividades para los
-                      miembros del club, donde pueden
-                      conocerse mejor, compartir ideas y pasar
-                      tiempo juntos fuera de las partidas.</p>
+                        miembros del club, donde pueden
+                        conocerse mejor, compartir ideas y pasar
+                        tiempo juntos fuera de las partidas.</p>
                 </article>
 
             </div>
@@ -180,10 +197,11 @@
     <footer>
         <h4>OVERclock - Coworking & Gaming</h4>
         <h4>Un espacio para trabajar, jugar y compartir.</h4>
-        <p>E-mail: overclock@gmail.com | Teléfono: 670 000 000   |  Ubicación: Torrent, Valencia</p>
+        <p>E-mail: overclock@gmail.com | Teléfono: 670 000 000 | Ubicación: Torrent, Valencia</p>
     </footer>
 
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>lucide.createIcons();</script>
 </body>
+
 </html>
