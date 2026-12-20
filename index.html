@@ -48,7 +48,7 @@
                 </div>
             </div>
 
-            <button id="themeBtn" type="button">Cambiar tema</button>
+            <button id="themeBtn" type="button" data-i18n="themeButton">Cambiar tema</button>
         </div>
     </header>
 
@@ -57,55 +57,59 @@
 
         <!-- Presentación -->
         <section id="club" class="hero">
-            <h2>Trabaja por la mañana.<br>Juega por la tarde.</h2>
-            <p>
+            <h2>
+                <span data-i18n="heroTitle1">Trabaja por la mañana.</span><br>
+                <span data-i18n="heroTitle2">Juega por la tarde.</span>
+            </h2>
+            
+            <p data-i18n="heroDescription">
                 OVERclock es un espacio que combina coworking,
                 tecnología y gaming en un mismo lugar.
             </p>
-            <a href="reservas.html" class="boton">Reservar ahora</a>
+            <a href="reservas.html" class="boton" data-i18n="bookNow">Reservar ahora</a>
         </section>
 
         <!-- Horarios -->
         <section class="horarios">
-            <h2>Un espacio para cada momento.</h2>
-            <p>Horario: De lunes a sábado, de 9:00 a 23:00.</p>
-            <p id="rowDay">
+            <h2 data-i18n="scheduleTitle">Un espacio para cada momento.</h2>
+            <p data-i18n="scheduleHours">Horario: De lunes a sábado, de 9:00 a 23:00.</p>
+            <p id="rowDay" data-i18n="scheduleDay">
                 Por la mañana: coworking y estudio (hasta las 16:00).
             </p>
 
-            <p id="rowNight">
+            <p id="rowNight" data-i18n="scheduleNight">
                 Por la tarde: gaming y comunidad (a partir de las 16:00).
             </p>
         </section>
 
         <!-- Espacios -->
         <section id="espacios">
-            <h2>Nuestros espacios</h2>
+            <h2 data-i18n="spacesTitle">Nuestros espacios</h2>
 
             <div class="contenedor">
 
                 <article class="card">
                     <img src="img/coworking.jpg" alt="Zona de coworking">
-                    <h3>Coworking</h3>
-                    <p>Un espacio tranquilo y cómodo para estudiar,
+                    <h3 data-i18n="coworkingTitle">Coworking</h3>
+                    <p data-i18n="coworkingDescription"> Un espacio tranquilo y cómodo para estudiar,
                         trabajar y avanzar en proyectos personales.</p>
                 </article>
 
                 <article class="card">
                     <img src="img/gaming.jpg" alt="Zona gaming">
-                    <h3>Gaming Arena</h3>
-                    <p>Una zona dedicada al gaming y los esports,
+                    <h3 data-i18n="gamingTitle">Gaming Arena</h3>
+                    <p data-i18n="gamingDescription"> Una zona dedicada al gaming y los esports,
                         equipada con ordenadores para jugar, competir
                         y disfrutar de partidas con otros miembros.</p>
                 </article>
 
                 <article class="card">
                     <img src="img/descanso.jpg" alt="Zona de descanso">
-                    <h3>Zona de descanso</h3>
-                    <p>Un lugar para hacer una pausa,
+                    <h3 data-i18n="restTitle">Zona de descanso</h3>
+                    <p data-i18n="restDescription">Un lugar para hacer una pausa,
                         tomar algo y hablar con otros miembros. Puedes venir aquí para descansar
                         después de estudiar, trabajar o jugar.</p>
-                    <p class="nota">No se necesita reserva.</p>
+                    <p class="nota" data-i18n="restNote">No se necesita reserva.</p>
                 </article>
 
             </div>
@@ -113,67 +117,67 @@
 
         <!-- Membresías -->
         <section id="membresias">
-            <h2>Nuestras membresías</h2>
+            <h2 data-i18n="membershipsTitle">Nuestras membresías</h2>
 
             <div class="contenedor">
 
                 <article class="card">
                     <h3>Basic</h3>
-                    <p>Acceso al coworking para estudiar/trabajar durante el día.</p>
+                    <p data-i18n="basicDescription">Acceso al coworking para estudiar/trabajar durante el día.</p>
                     <p class="precio">49 €/mes</p>
                 </article>
 
                 <article class="card">
                     <h3>Premium</h3>
-                    <p>Acceso al coworking y gaming en el mismo tiempo.</p>
+                    <p data-i18n="premiumDescription">Acceso al coworking y gaming en el mismo tiempo.</p>
                     <p class="precio">79 €/mes</p>
                 </article>
 
                 <article class="card">
                     <h3>Gaming</h3>
-                    <p>Acceso a la zona gaming para jugar y competir.</p>
+                    <p data-i18n="gamingMembershipDescription">Acceso a la zona gaming para jugar y competir.</p>
                     <p class="precio">59 €/mes</p>
                 </article>
 
             </div>
 
-            <button type="button" class="boton" id="mostrarInfo" aria-expanded="false" aria-controls="formInfo">
+            <button type="button" class="boton" id="mostrarInfo" aria-expanded="false" aria-controls="formInfo" data-i18n="membershipButton">
                 Reservar membresía
             </button>
 
             <form id="formInfo" hidden>
 
-                <h3>Solicitar información</h3>
+                <h3 data-i18n="infoTitle">Solicitar información</h3>
 
-                <label for="tipoMembresia">Tipo de membresía</label>
+                <label for="tipoMembresia" data-i18n="membershipType">Tipo de membresía</label>
                 <select id="tipoMembresia" name="tipoMembresia" required>
-                    <option value="">Selecciona una membresía</option>
+                    <option value="" data-i18n="selectMembership">Selecciona una membresía</option>
                     <option value="Basic">Basic</option>
                     <option value="Premium">Premium</option>
                     <option value="Gaming">Gaming</option>
                 </select>
 
-                <label for="nombreInfo">Nombre</label>
+                <label for="nombreInfo" data-i18n="nameLabel">Nombre</label>
                 <input type="text" id="nombreInfo" name="nombre" required>
 
-                <label for="emailInfo">Correo electrónico</label>
+                <label for="emailInfo" data-i18n="emailLabel">Correo electrónico</label>
                 <input type="email" id="emailInfo" name="email" required>
 
-                <button type="submit">Enviar solicitud</button>
+                <button type="submit" data-i18n="send">Enviar</button>
 
             </form>
         </section>
 
         <!-- Eventos -->
         <section id="eventos">
-            <h2>Eventos</h2>
+            <h2 data-i18n="eventsTitle">Eventos</h2>
 
             <div class="contenedor">
 
                 <article class="card">
                     <img src="img/torneo.jpg" alt="Torneo de videojuegos">
-                    <h3>Torneos gaming</h3>
-                    <p>Organizamos competiciones contra
+                    <h3 data-i18n="tournamentsTitle">Torneos gaming</h3>
+                    <p data-i18n="tournamentsDescription">Organizamos competiciones contra
                         equipos de otros clubes en diferentes videojuegos.
                         Puedes participar con tu propio equipo y poner a prueba
                         tus habilidades.</p>
@@ -181,8 +185,8 @@
 
                 <article class="card">
                     <img src="img/equipo.jpg" alt="Personas trabajando en equipo">
-                    <h3>Comunidad</h3>
-                    <p>Organizamos actividades para los
+                    <h3 data-i18n="communityTitle">Comunidad</h3>
+                    <p data-i18n="communityDescription">Organizamos actividades para los
                         miembros del club, donde pueden
                         conocerse mejor, compartir ideas y pasar
                         tiempo juntos fuera de las partidas.</p>
@@ -195,9 +199,9 @@
 
     <!-- Pie de página -->
     <footer>
-        <h4>OVERclock - Coworking & Gaming</h4>
-        <h4>Un espacio para trabajar, jugar y compartir.</h4>
-        <p>E-mail: overclock@gmail.com | Teléfono: 670 000 000 | Ubicación: Torrent, Valencia</p>
+        <h4 data-i18n="footerTitle">OVERclock - Coworking & Gaming</h4>
+        <h4 data-i18n="footerDescription">Un espacio para trabajar, jugar y compartir.</h4>
+        <p data-i18n="footerContact">E-mail: overclock@gmail.com | Teléfono: 670 000 000 | Ubicación: Torrent, Valencia</p>
     </footer>
 
     <script src="https://unpkg.com/lucide@latest"></script>
