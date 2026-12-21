@@ -202,7 +202,7 @@ const traducciones = {
 
         heroTitle1: "Работай утром.",
         heroTitle2: "Играй вечером.",
-        heroDescription: "OVERclock — пространство, объединяющее коворкинг, технологии и гейминг.",
+        heroDescription: "OVERclock это пространство, объединяющее коворкинг, технологии и гейминг.",
         bookNow: "Забронировать",
 
         scheduleTitle: "Пространство для каждого момента.",
@@ -268,7 +268,7 @@ const traducciones = {
 };
 
 
-// Текущий язык
+// Idioma actual
 let idioma = localStorage.getItem("idioma") || "es";
 
 if (!traducciones[idioma]) {
@@ -276,7 +276,7 @@ if (!traducciones[idioma]) {
 }
 
 
-// Обновить текст кнопки темы
+// Actualizar el texto del botón del tema
 function actualizarTextoTema() {
     if (!themeBtn) return;
 
@@ -288,7 +288,7 @@ function actualizarTextoTema() {
 }
 
 
-// Перевести страницу
+// Traducir la página
 function cambiarIdioma(nuevoIdioma) {
     if (!traducciones[nuevoIdioma]) return;
 
